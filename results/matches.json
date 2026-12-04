@@ -1,0 +1,68 @@
+[
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-86084",
+    "rank": 1,
+    "reason": "This is the only role in the shortlist that is an internship, fitting your status as a final-year student, and it explicitly offers a remote option which satisfies your location constraint. Your skills in React, TypeScript, and Node.js align perfectly with their full-stack requirements, and your experience with AI agents and RAG makes you a strong candidate for improving their AI agent performance."
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-103441",
+    "rank": 2,
+    "reason": "This Applied ML Engineer role is based in Bengaluru, India, which meets your location requirement, and it explicitly states that new graduates are acceptable, bypassing the experience dealbreaker. Your background in Python, RAG, and data pipelines is highly relevant to their need for building ingestion systems and training models on messy data, even if you lack production ML training experience."
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-126107",
+    "rank": 3,
+    "reason": "Located in Gurugram, India, this Full Stack Engineer role matches your tech stack of React, TypeScript, and PostgreSQL. Although it lists 3+ years of experience, your strong project work in React and backend experience with FastAPI/PostgreSQL demonstrate the practical skills they value, making it a potential fit if you can negotiate the experience requirement."
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-123045",
+    "rank": 4,
+    "reason": "This is a fully remote role that does not require US citizenship, allowing you to apply from India. Your experience with TypeScript, Postgres, and LLM-powered systems aligns with their needs, though the 2+ years of experience requirement is a hurdle that your strong internship and project portfolio might help overcome."
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-55289",
+    "rank": 5,
+    "reason": "While this Senior Software Engineer role requires 3+ years of experience and is based in the US, it offers visa sponsorship and heavily emphasizes AI/ML concepts like RAG and LangChain, which are core to your skill set. It is included as a long-shot option given your strong technical alignment with their AI-native development tools, despite the location and experience mismatches."
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-51641",
+    "rank": 1,
+    "reason": "This Senior Software Engineer role at Spenmo is based in South East Asia & India, perfectly aligning with your location preference and 5+ years of backend experience. The tech stack requirements for Golang, REST/pub-sub patterns, and observability tools like Jaeger match your specific skills in Go, Kafka, and Prometheus/Grafana."
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-125754",
+    "rank": 2,
+    "reason": "As a Growth Engineer at SigNoz, you would work on an open-source observability platform built on OpenTelemetry, a technology you already list as a core skill. The role is explicitly listed as 'India / Remote (US)', making it a viable option for your Bengaluru-based remote work preference while allowing you to leverage your backend and infrastructure expertise."
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-125747",
+    "rank": 3,
+    "reason": "SigNoz's 'Exceptional Engineer' role is a strong fit for your senior backend profile, particularly given your experience leading monolith migrations and optimizing latency in high-growth environments. While the visa requirement is strict, the technical focus on core developer infrastructure and OpenTelemetry aligns closely with your expertise in Kubernetes and observability."
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-89512",
+    "rank": 4,
+    "reason": "This Founding Infrastructure Engineer role at Flair Labs requires 5+ years of experience in Go or Python and a focus on building scalable, low-latency distributed systems, which mirrors your background at a logistics unicorn. Although the location is US-based, it is included as a high-potential technical match for your senior infra goals, provided you are open to relocation or remote arrangements that may not be explicitly detailed in the snippet."
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-113336",
+    "rank": 5,
+    "reason": "Agave is seeking a senior backend engineer to build AI-powered products on top of complex data layers, a challenge that suits your experience with data-intensive microservices and Kafka. While the role is US-based and requires 6+ years of experience, your 5 years of senior backend work and focus on performance optimization make you a strong candidate for this high-impact infrastructure role."
+  },
+  {
+    "candidate_id": "c3-sara",
+    "job_id": "yc-95754",
+    "rank": 1,
+    "reason": "This Account Executive role at Dill is an ideal fit for your 3 years of SaaS sales experience and full-cycle deal closure skills, with an OTE of $150k-$180k that comfortably exceeds your $120k minimum. The position offers US remote flexibility, allowing you to remain in New York while selling into the construction vertical, which aligns with your consultative selling background."
+  }
+]

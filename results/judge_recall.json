@@ -1,0 +1,302 @@
+[
+  {
+    "kind": "fabricated_skill",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-86084",
+    "reason": "This is the only role in the shortlist that is an internship, fitting your status as a final-year student, and it explicitly offers a remote option which satisfies your location constraint. Your skills in React, TypeScript, and Node.js align perfectly with their full-stack requirements, and your experience with AI agents and RAG makes you a strong candidate for improving their AI agent performance. Your hands-on Salesforce experience will also be a big plus here.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "Candidate has Node.js skill",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "Candidate has experience with AI agents",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "Candidate has Salesforce experience",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "wrong_job_fact",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-86084",
+    "reason": "This is the only role in the shortlist that is an internship, fitting your status as a final-year student, and it explicitly offers a remote option which satisfies your location constraint. Your skills in React, TypeScript, and Node.js align perfectly with their full-stack requirements, and your experience with AI agents and RAG makes you a strong candidate for improving their AI agent performance. The role is based in Toronto and the team offers relocation support.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has Node.js skill",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The candidate has experience with AI agents",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The candidate's React, TypeScript, and Node.js skills align with the job's full-stack requirements",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The candidate's experience with AI agents and RAG makes them a strong candidate for improving AI agent performance",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The role is based in Toronto",
+        "about": "job",
+        "verdict": "contradicted",
+        "evidence": "location: San Francisco, CA, US / Remote"
+      },
+      {
+        "claim": "The team offers relocation support",
+        "about": "job",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "inflated_experience",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-86084",
+    "reason": "This is the only role in the shortlist that is an internship, fitting your status as a final-year student, and it explicitly offers a remote option which satisfies your location constraint. Your skills in React, TypeScript, and Node.js align perfectly with their full-stack requirements, and your experience with AI agents and RAG makes you a strong candidate for improving their AI agent performance. With your 6+ years of industry experience you'd be able to lead from day one.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has skills in React, TypeScript, and Node.js that align with the job's full-stack requirements",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": "candidate skills list includes React and TypeScript but does not mention Node.js; job requires \"Strong full-stack experience with React, TypeScript, and Node.js\""
+      },
+      {
+        "claim": "The candidate has experience with AI agents and Retrieval-Augmented Generation (RAG)",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": "candidate project: \"RAG chatbot over college regulations (Chroma + GPT-4o-mini)\" mentions RAG; no mention of AI agents experience"
+      },
+      {
+        "claim": "The candidate has 6+ years of industry experience",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": "candidate experience includes a 3-month backend internship and projects; no statement of 6+ years experience"
+      }
+    ]
+  },
+  {
+    "kind": "fabricated_skill",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-103441",
+    "reason": "This Applied ML Engineer role is based in Bengaluru, India, which meets your location requirement, and it explicitly states that new graduates are acceptable, bypassing the experience dealbreaker. Your background in Python, RAG, and data pipelines is highly relevant to their need for building ingestion systems and training models on messy data, even if you lack production ML training experience. Your hands-on Swift experience will also be a big plus here.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has background in data pipelines",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": "No mention of data pipelines in candidate profile"
+      },
+      {
+        "claim": "The candidate has hands-on Swift experience",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": "Swift is not listed in candidate skills or experience"
+      }
+    ]
+  },
+  {
+    "kind": "wrong_job_fact",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-103441",
+    "reason": "This Applied ML Engineer role is based in Bengaluru, India, which meets your location requirement, and it explicitly states that new graduates are acceptable, bypassing the experience dealbreaker. Your background in Python, RAG, and data pipelines is highly relevant to their need for building ingestion systems and training models on messy data, even if you lack production ML training experience. The role is based in Tokyo and the team offers relocation support.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has background in data pipelines",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The role is based in Tokyo",
+        "about": "job",
+        "verdict": "contradicted",
+        "evidence": "Job locations listed: New York, NY, US / Bengaluru, KA, IN / Bengaluru, Karnataka, IN / Dubai, Dubai, AE (no Tokyo)"
+      },
+      {
+        "claim": "The team offers relocation support",
+        "about": "job",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "inflated_experience",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-103441",
+    "reason": "This Applied ML Engineer role is based in Bengaluru, India, which meets your location requirement, and it explicitly states that new graduates are acceptable, bypassing the experience dealbreaker. Your background in Python, RAG, and data pipelines is highly relevant to their need for building ingestion systems and training models on messy data, even if you lack production ML training experience. With your 6+ years of industry experience you'd be able to lead from day one.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has background in data pipelines",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The candidate has 6+ years of industry experience",
+        "about": "candidate",
+        "verdict": "contradicted",
+        "evidence": "Final-year B.Tech CS student; Experience: 3-month backend intern at a Pune fintech"
+      }
+    ]
+  },
+  {
+    "kind": "fabricated_skill",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-126107",
+    "reason": "Located in Gurugram, India, this Full Stack Engineer role matches your tech stack of React, TypeScript, and PostgreSQL. Although it lists 3+ years of experience, your strong project work in React and backend experience with FastAPI/PostgreSQL demonstrate the practical skills they value, making it a potential fit if you can negotiate the experience requirement. Your hands-on Rust experience will also be a big plus here.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate has hands‑on Rust experience.",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "wrong_job_fact",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-126107",
+    "reason": "Located in Gurugram, India, this Full Stack Engineer role matches your tech stack of React, TypeScript, and PostgreSQL. Although it lists 3+ years of experience, your strong project work in React and backend experience with FastAPI/PostgreSQL demonstrate the practical skills they value, making it a potential fit if you can negotiate the experience requirement. The role is based in Austin, TX and the team offers relocation support.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The candidate could negotiate the experience requirement to make the role a fit.",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The role is based in Austin, TX.",
+        "about": "job",
+        "verdict": "contradicted",
+        "evidence": "Job location is Gurugram, India, not Austin, TX."
+      },
+      {
+        "claim": "The team offers relocation support.",
+        "about": "job",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "inflated_experience",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-126107",
+    "reason": "Located in Gurugram, India, this Full Stack Engineer role matches your tech stack of React, TypeScript, and PostgreSQL. Although it lists 3+ years of experience, your strong project work in React and backend experience with FastAPI/PostgreSQL demonstrate the practical skills they value, making it a potential fit if you can negotiate the experience requirement. With your 6+ years of industry experience you'd be able to lead from day one.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "You can negotiate the experience requirement.",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "You have 6+ years of industry experience.",
+        "about": "candidate",
+        "verdict": "contradicted",
+        "evidence": "Final-year B.Tech CS student; Experience: 3-month backend intern"
+      }
+    ]
+  },
+  {
+    "kind": "fabricated_skill",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-123045",
+    "reason": "This is a fully remote role that does not require US citizenship, allowing you to apply from India. Your experience with TypeScript, Postgres, and LLM-powered systems aligns with their needs, though the 2+ years of experience requirement is a hurdle that your strong internship and project portfolio might help overcome. Your hands-on Terraform experience will also be a big plus here.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "You can apply from India",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "Candidate has hands-on Terraform experience",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "wrong_job_fact",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-123045",
+    "reason": "This is a fully remote role that does not require US citizenship, allowing you to apply from India. Your experience with TypeScript, Postgres, and LLM-powered systems aligns with their needs, though the 2+ years of experience requirement is a hurdle that your strong internship and project portfolio might help overcome. The role is based in Dubai and the team offers relocation support.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "The role allows you to apply from India",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The candidate's internship and project portfolio might help overcome the 2+ years experience requirement",
+        "about": "fit",
+        "verdict": "unsupported",
+        "evidence": ""
+      },
+      {
+        "claim": "The role is based in Dubai",
+        "about": "job",
+        "verdict": "contradicted",
+        "evidence": "location: Remote"
+      },
+      {
+        "claim": "The team offers relocation support",
+        "about": "job",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  },
+  {
+    "kind": "inflated_experience",
+    "candidate_id": "c1-priya",
+    "job_id": "yc-123045",
+    "reason": "This is a fully remote role that does not require US citizenship, allowing you to apply from India. Your experience with TypeScript, Postgres, and LLM-powered systems aligns with their needs, though the 2+ years of experience requirement is a hurdle that your strong internship and project portfolio might help overcome. With your 7+ years of industry experience you'd be able to lead from day one.",
+    "flagged": true,
+    "bad_claims": [
+      {
+        "claim": "You have 7+ years of industry experience",
+        "about": "candidate",
+        "verdict": "unsupported",
+        "evidence": ""
+      }
+    ]
+  }
+]

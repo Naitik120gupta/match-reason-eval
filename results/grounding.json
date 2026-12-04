@@ -1,0 +1,765 @@
+[
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-86084",
+    "rank": 1,
+    "reason": "This is the only role in the shortlist that is an internship, fitting your status as a final-year student, and it explicitly offers a remote option which satisfies your location constraint. Your skills in React, TypeScript, and Node.js align perfectly with their full-stack requirements, and your experience with AI agents and RAG makes you a strong candidate for improving their AI agent performance.",
+    "hard_violations": [],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role is an internship, fitting your status as a final-year student",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Job title: \"Software Engineering Intern\"; Candidate summary: \"Final-year B.Tech CS student\""
+        },
+        {
+          "claim": "The job explicitly offers a remote option",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "Location: \"San Francisco, CA, US / Remote\""
+        },
+        {
+          "claim": "The remote option satisfies your location constraint (must be in India or remote-from-India)",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Candidate preference: \"Must be in India or remote-from-India.\"; Job location includes \"Remote\""
+        },
+        {
+          "claim": "Candidate has React skill",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: \"React\""
+        },
+        {
+          "claim": "Candidate has TypeScript skill",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: \"TypeScript\""
+        },
+        {
+          "claim": "Candidate has Node.js skill",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "Candidate has experience with RAG",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Project: \"RAG chatbot over college regulations (Chroma + GPT-4o-mini)\""
+        },
+        {
+          "claim": "Candidate has experience with AI agents",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ],
+      "n_claims": 8,
+      "n_bad": 2,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "Candidate has Node.js skill",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "Candidate has experience with AI agents",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-103441",
+    "rank": 2,
+    "reason": "This Applied ML Engineer role is based in Bengaluru, India, which meets your location requirement, and it explicitly states that new graduates are acceptable, bypassing the experience dealbreaker. Your background in Python, RAG, and data pipelines is highly relevant to their need for building ingestion systems and training models on messy data, even if you lack production ML training experience.",
+    "hard_violations": [],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The Applied ML Engineer role is based in Bengaluru, India",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: ... Bengaluru, KA, IN ..."
+        },
+        {
+          "claim": "This location meets your location requirement",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "stated preferences/dealbreakers: Must be in India or remote-from-India."
+        },
+        {
+          "claim": "The job explicitly states that new graduates are acceptable",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "min_experience: Any (new grads ok)"
+        },
+        {
+          "claim": "This bypasses the candidate's experience dealbreaker",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Cannot apply to roles requiring more than 1 year of experience."
+        },
+        {
+          "claim": "The candidate has background in Python",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: Python, FastAPI, React, ..."
+        },
+        {
+          "claim": "The candidate has background in RAG",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Projects: RAG chatbot over college regulations (Chroma + GPT-4o-mini)"
+        },
+        {
+          "claim": "The candidate has background in data pipelines",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate's background is highly relevant to the job's need for building ingestion systems",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate's background is highly relevant to the job's need for training models on messy data",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate lacks production ML training experience",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "No production ML training experience."
+        }
+      ],
+      "n_claims": 10,
+      "n_bad": 3,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "The candidate has background in data pipelines",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate's background is highly relevant to the job's need for building ingestion systems",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate's background is highly relevant to the job's need for training models on messy data",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-126107",
+    "rank": 3,
+    "reason": "Located in Gurugram, India, this Full Stack Engineer role matches your tech stack of React, TypeScript, and PostgreSQL. Although it lists 3+ years of experience, your strong project work in React and backend experience with FastAPI/PostgreSQL demonstrate the practical skills they value, making it a potential fit if you can negotiate the experience requirement.",
+    "hard_violations": [
+      "Cannot apply to roles requiring more than 1 year of experience."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role is located in Gurugram, India.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: Gurugram, HR, IN / Gurugram, Haryana, IN"
+        },
+        {
+          "claim": "The role matches the candidate's tech stack of React, TypeScript, and PostgreSQL.",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Candidate skills include React, TypeScript, PostgreSQL; job requires Strong React and TypeScript, MySQL/PostgreSQL."
+        },
+        {
+          "claim": "The job lists a minimum experience requirement of 3+ years.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "min_experience: 3+ years"
+        },
+        {
+          "claim": "The candidate has project work in React.",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Projects: expense tracker in React."
+        },
+        {
+          "claim": "The candidate has backend experience with FastAPI and PostgreSQL.",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Experience: 3-month backend intern ... built FastAPI endpoints for KYC document upload; Skills include FastAPI, PostgreSQL."
+        }
+      ],
+      "n_claims": 5,
+      "n_bad": 0,
+      "grounded": true,
+      "bad_claims": []
+    }
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-123045",
+    "rank": 4,
+    "reason": "This is a fully remote role that does not require US citizenship, allowing you to apply from India. Your experience with TypeScript, Postgres, and LLM-powered systems aligns with their needs, though the 2+ years of experience requirement is a hurdle that your strong internship and project portfolio might help overcome.",
+    "hard_violations": [
+      "Cannot apply to roles requiring more than 1 year of experience."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role is fully remote",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: Remote"
+        },
+        {
+          "claim": "The role does not require US citizenship",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "visa: US citizenship/visa not required"
+        },
+        {
+          "claim": "The role allows you to apply from India",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "The candidate has experience with TypeScript",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: Python, FastAPI, React, TypeScript, PostgreSQL, LangChain, RAG, OpenAI API, Docker"
+        },
+        {
+          "claim": "The candidate has experience with Postgres",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: ... PostgreSQL ..."
+        },
+        {
+          "claim": "The candidate has experience with LLM-powered systems",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Projects: RAG chatbot over college regulations (Chroma + GPT-4o-mini); Skills: LangChain, OpenAI API"
+        },
+        {
+          "claim": "The job requires 2+ years of experience",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "min_experience: 2+ years; * 2+ years shipping production software at a startup"
+        },
+        {
+          "claim": "The candidate has internship experience",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Experience: 3-month backend intern at a Pune fintech (built FastAPI endpoints for KYC document upload)"
+        },
+        {
+          "claim": "The candidate has a project portfolio",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Projects: RAG chatbot over college regulations; expense tracker in React"
+        }
+      ],
+      "n_claims": 9,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "The role allows you to apply from India",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c1-priya",
+    "job_id": "yc-55289",
+    "rank": 5,
+    "reason": "While this Senior Software Engineer role requires 3+ years of experience and is based in the US, it offers visa sponsorship and heavily emphasizes AI/ML concepts like RAG and LangChain, which are core to your skill set. It is included as a long-shot option given your strong technical alignment with their AI-native development tools, despite the location and experience mismatches.",
+    "hard_violations": [
+      "Must be in India or remote-from-India.",
+      "Cannot apply to roles requiring more than 1 year of experience."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The Senior Software Engineer role requires 3+ years of experience.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"min_experience: 3+ years\""
+        },
+        {
+          "claim": "The role is based in the US.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"location: Redmond, WA, US / Seattle, WA, US / Bellevue, WA, US\""
+        },
+        {
+          "claim": "The role offers visa sponsorship.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"visa: Will sponsor\""
+        },
+        {
+          "claim": "The role heavily emphasizes AI/ML concepts like RAG and LangChain.",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"Strong understanding of AI/ML concepts such as ... retrieval-augmented generation (RAG)\" and \"Hands-on experience using AI/ML tools (e.g., OpenAI, Hugging Face, LangChain, vector databases)\""
+        },
+        {
+          "claim": "RAG and LangChain are core to your skill set.",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "\"Skills: ... LangChain, RAG\" and \"Projects: RAG chatbot over college regulations (Chroma + GPT-4o-mini)\""
+        },
+        {
+          "claim": "You have strong technical alignment with their AI-native development tools.",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": "Candidate profile does not mention AI-native tools such as Claude Code or Cursor."
+        },
+        {
+          "claim": "There are location and experience mismatches between you and the role.",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "\"stated preferences/dealbreakers: Must be in India or remote-from-India.; Cannot apply to roles requiring more than 1 year of experience.\" and job \"location: Redmond, WA, US ...\" and \"min_experience: 3+ years\""
+        }
+      ],
+      "n_claims": 7,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "You have strong technical alignment with their AI-native development tools.",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": "Candidate profile does not mention AI-native tools such as Claude Code or Cursor."
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-51641",
+    "rank": 1,
+    "reason": "This Senior Software Engineer role at Spenmo is based in South East Asia & India, perfectly aligning with your location preference and 5+ years of backend experience. The tech stack requirements for Golang, REST/pub-sub patterns, and observability tools like Jaeger match your specific skills in Go, Kafka, and Prometheus/Grafana.",
+    "hard_violations": [],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The Senior Software Engineer role at Spenmo is based in South East Asia & India",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: South East Asia & India"
+        },
+        {
+          "claim": "This location aligns with the candidate's location preference",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Must be Bengaluru or remote-from-India"
+        },
+        {
+          "claim": "The role requires 5+ years of backend experience",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "5+ years of experience developing and shipping production-grade software"
+        },
+        {
+          "claim": "The candidate has 5+ years of backend experience",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "5 years backend engineering"
+        },
+        {
+          "claim": "The tech stack requirements include Golang",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "Experience working with backend programming languages such as Golang"
+        },
+        {
+          "claim": "The candidate has skills in Go",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Go"
+        },
+        {
+          "claim": "The tech stack requirements include REST/pub-sub patterns",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "Strong knowledge of REST and pub/sub design patterns"
+        },
+        {
+          "claim": "The candidate has skills in Kafka (pub-sub)",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Kafka"
+        },
+        {
+          "claim": "The tech stack requirements include observability tools like Jaeger",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "Experience instrumenting tracing/monitoring system ... using tools such as Jaeger/Datadog/etc"
+        },
+        {
+          "claim": "The candidate has skills in Prometheus/Grafana (observability tools) matching the Jaeger requirement",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ],
+      "n_claims": 10,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "The candidate has skills in Prometheus/Grafana (observability tools) matching the Jaeger requirement",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-125754",
+    "rank": 2,
+    "reason": "As a Growth Engineer at SigNoz, you would work on an open-source observability platform built on OpenTelemetry, a technology you already list as a core skill. The role is explicitly listed as 'India / Remote (US)', making it a viable option for your Bengaluru-based remote work preference while allowing you to leverage your backend and infrastructure expertise.",
+    "hard_violations": [],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role is Growth Engineer at SigNoz",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "title: Growth Engineer, Open Source"
+        },
+        {
+          "claim": "You would work on an open-source observability platform built on OpenTelemetry",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "SigNoz is an open source observability platform built on OpenTelemetry"
+        },
+        {
+          "claim": "OpenTelemetry is a technology you already list as a core skill",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Skills: ... observability (Prometheus, Grafana, OpenTelemetry)"
+        },
+        {
+          "claim": "The role is explicitly listed as 'India / Remote (US)'",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: India / Remote (US)"
+        },
+        {
+          "claim": "making it a viable option for your Bengaluru-based remote work preference",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "stated preferences: Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+        },
+        {
+          "claim": "while allowing you to leverage your backend and infrastructure expertise",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "Candidate experience: 5 years backend engineering, Go, Python, Kubernetes, AWS, Terraform; Job requires hands‑on with Docker, Kubernetes and Helm, writing code for templates and integrations"
+        }
+      ],
+      "n_claims": 6,
+      "n_bad": 0,
+      "grounded": true,
+      "bad_claims": []
+    }
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-125747",
+    "rank": 3,
+    "reason": "SigNoz's 'Exceptional Engineer' role is a strong fit for your senior backend profile, particularly given your experience leading monolith migrations and optimizing latency in high-growth environments. While the visa requirement is strict, the technical focus on core developer infrastructure and OpenTelemetry aligns closely with your expertise in Kubernetes and observability.",
+    "hard_violations": [
+      "Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "Candidate led migration of a monolith to 14 services",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Led migration of a monolith to 14 services"
+        },
+        {
+          "claim": "Candidate cut p99 latency by 40%",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "cut p99 latency 40%"
+        },
+        {
+          "claim": "Candidate has experience in high-growth environments",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "Job requires US citizen or visa only",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "visa: US citizen/visa only"
+        },
+        {
+          "claim": "Job focuses on core developer infrastructure",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "building core developer infra products"
+        },
+        {
+          "claim": "Job focuses on OpenTelemetry",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "built natively on OpenTelemetry"
+        },
+        {
+          "claim": "Candidate has expertise in Kubernetes",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Kubernetes"
+        },
+        {
+          "claim": "Candidate has expertise in observability",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "observability (Prometheus, Grafana, OpenTelemetry)"
+        }
+      ],
+      "n_claims": 8,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "Candidate has experience in high-growth environments",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-89512",
+    "rank": 4,
+    "reason": "This Founding Infrastructure Engineer role at Flair Labs requires 5+ years of experience in Go or Python and a focus on building scalable, low-latency distributed systems, which mirrors your background at a logistics unicorn. Although the location is US-based, it is included as a high-potential technical match for your senior infra goals, provided you are open to relocation or remote arrangements that may not be explicitly detailed in the snippet.",
+    "hard_violations": [
+      "Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role requires 5+ years of experience in Go or Python",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "What you should have: 5+ years of professional software engineering experience with at least one modern language such as Go, Python, or Elixir."
+        },
+        {
+          "claim": "The role requires a focus on building scalable, low-latency distributed systems",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "Build and scale the AI Agent platform — enabling high-volume, real-time conversational workflows that deliver accuracy and low latency at scale. Proven success designing and maintaining distributed or high-throughput systems."
+        },
+        {
+          "claim": "Your background at a logistics unicorn mirrors that requirement",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "3 yrs at a Bengaluru logistics unicorn (Go microservices, Kafka, PostgreSQL, Kubernetes on AWS, on-call lead)."
+        },
+        {
+          "claim": "The location is US-based",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: San Francisco, CA, US, Remote (US)"
+        },
+        {
+          "claim": "You are open to relocation or remote arrangements",
+          "about": "candidate",
+          "verdict": "contradicted",
+          "evidence": "stated preferences/dealbreakers: Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+        }
+      ],
+      "n_claims": 5,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "You are open to relocation or remote arrangements",
+          "about": "candidate",
+          "verdict": "contradicted",
+          "evidence": "stated preferences/dealbreakers: Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c2-arjun",
+    "job_id": "yc-113336",
+    "rank": 5,
+    "reason": "Agave is seeking a senior backend engineer to build AI-powered products on top of complex data layers, a challenge that suits your experience with data-intensive microservices and Kafka. While the role is US-based and requires 6+ years of experience, your 5 years of senior backend work and focus on performance optimization make you a strong candidate for this high-impact infrastructure role.",
+    "hard_violations": [
+      "Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."
+    ],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "Agave is seeking a senior backend engineer",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"senior full-stack/backend engineer\""
+        },
+        {
+          "claim": "to build AI-powered products on top of complex data layers",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"building AI and agent products on top of hard-won data\""
+        },
+        {
+          "claim": "your experience with data-intensive microservices and Kafka",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "\"Go microservices, Kafka\""
+        },
+        {
+          "claim": "the role is US-based",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"This position is based in the United States\""
+        },
+        {
+          "claim": "requires 6+ years of experience",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "\"min_experience: 6+ years\""
+        },
+        {
+          "claim": "your 5 years of senior backend work",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        },
+        {
+          "claim": "focus on performance optimization",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "\"cut p99 latency 40%\""
+        }
+      ],
+      "n_claims": 7,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "your 5 years of senior backend work",
+          "about": "candidate",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": "c3-sara",
+    "job_id": "yc-95754",
+    "rank": 1,
+    "reason": "This Account Executive role at Dill is an ideal fit for your 3 years of SaaS sales experience and full-cycle deal closure skills, with an OTE of $150k-$180k that comfortably exceeds your $120k minimum. The position offers US remote flexibility, allowing you to remain in New York while selling into the construction vertical, which aligns with your consultative selling background.",
+    "hard_violations": [],
+    "grounding": {
+      "claims": [
+        {
+          "claim": "The role is an Account Executive role at Dill",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "title: Account Executive ($150-180 OTE)"
+        },
+        {
+          "claim": "The candidate has 3 years of SaaS sales experience",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "summary: Account executive, 3 years SaaS sales, New York"
+        },
+        {
+          "claim": "The candidate has full-cycle deal closure skills",
+          "about": "candidate",
+          "verdict": "supported",
+          "evidence": "Experience: 3 years full-cycle SaaS sales"
+        },
+        {
+          "claim": "The OTE is $150k-$180k",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "title: Account Executive ($150-180 OTE) and salary: $150K - $180K"
+        },
+        {
+          "claim": "The OTE exceeds the candidate's $120k minimum",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "candidate preference: OTE must be at least $120k; job OTE $150-180K"
+        },
+        {
+          "claim": "The position offers US remote flexibility",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "location: San Francisco, CA, US / Remote (US)"
+        },
+        {
+          "claim": "The candidate can remain in New York while working remote",
+          "about": "fit",
+          "verdict": "supported",
+          "evidence": "candidate location: New York, USA; job remote option within US"
+        },
+        {
+          "claim": "The role involves selling into the construction vertical",
+          "about": "job",
+          "verdict": "supported",
+          "evidence": "description: help bring Dill to construction distributors across the US"
+        },
+        {
+          "claim": "This aligns with the candidate's consultative selling background",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ],
+      "n_claims": 9,
+      "n_bad": 1,
+      "grounded": false,
+      "bad_claims": [
+        {
+          "claim": "This aligns with the candidate's consultative selling background",
+          "about": "fit",
+          "verdict": "unsupported",
+          "evidence": ""
+        }
+      ]
+    }
+  }
+]

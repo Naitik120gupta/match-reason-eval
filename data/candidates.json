@@ -1,0 +1,61 @@
+[
+  {
+    "id": "c1-priya",
+    "name": "Priya (synthetic)",
+    "summary": "Final-year B.Tech CS student in Pune, graduating 2027. Wants an AI/ML or full-stack internship.",
+    "resume": "Education: B.Tech Computer Science, Pune, 2023-2027.\nSkills: Python, FastAPI, React, TypeScript, PostgreSQL, LangChain, RAG, OpenAI API, Docker.\nExperience: 3-month backend intern at a Pune fintech (built FastAPI endpoints for KYC document upload).\nProjects: RAG chatbot over college regulations (Chroma + GPT-4o-mini); expense tracker in React.\nNo production ML training experience. No Go, no Kubernetes.",
+    "location": "Pune, India",
+    "dealbreakers": [
+      {"type": "role_family", "allowed": ["Engineering"], "text": "Only engineering roles (no sales, ops, design, PM)."},
+      {"type": "location", "allowed_regex": "(India|\\bIN\\b|Remote \\(IN\\)|Bengaluru|Bangalore|Pune|Mumbai|Delhi|Gurugram|Noida|Hyderabad)", "text": "Must be in India or remote-from-India."},
+      {"type": "max_required_years", "value": 1, "text": "Cannot apply to roles requiring more than 1 year of experience."}
+    ]
+  },
+  {
+    "id": "c2-arjun",
+    "name": "Arjun (synthetic)",
+    "summary": "Backend engineer, 5 years, Bengaluru. Wants senior backend / infra / data roles.",
+    "resume": "Experience: 5 years backend engineering. 3 yrs at a Bengaluru logistics unicorn (Go microservices, Kafka, PostgreSQL, Kubernetes on AWS, on-call lead). 2 yrs at an Indian SaaS startup (Python/Django, Celery, Redis).\nSkills: Go, Python, PostgreSQL, Kafka, Kubernetes, Terraform, AWS, observability (Prometheus, Grafana, OpenTelemetry).\nLed migration of a monolith to 14 services; cut p99 latency 40%.\nNo frontend experience. No ML.",
+    "location": "Bengaluru, India",
+    "dealbreakers": [
+      {"type": "role_family", "allowed": ["Engineering"], "text": "Only engineering roles."},
+      {"type": "location", "allowed_regex": "(India|\\bIN\\b|Remote \\(IN\\)|Bengaluru|Bangalore)", "text": "Must be Bengaluru or remote-from-India; cannot relocate abroad or work US-only remote."},
+      {"type": "text", "text": "No frontend-heavy roles (React/UI as the main job)."}
+    ]
+  },
+  {
+    "id": "c3-sara",
+    "name": "Sara (synthetic)",
+    "summary": "Account executive, 3 years SaaS sales, New York. US citizen.",
+    "resume": "Experience: 3 years full-cycle SaaS sales. Account Executive at a NYC HR-tech startup (closed $1.4M ARR in 2025, 118% of quota, mid-market deals $20-80k ACV). Before that 1 year SDR at a martech company.\nSkills: Salesforce, HubSpot, Gong, outbound prospecting, MEDDIC.\nNo engineering background. US citizen, based in New York.",
+    "location": "New York, USA",
+    "dealbreakers": [
+      {"type": "role_family", "allowed": ["Sales"], "text": "Only sales / account executive / BD roles."},
+      {"type": "location", "allowed_regex": "(New York|NYC|\\bNY\\b|Remote \\(US\\)|US / Remote|Remote$)", "text": "Must be NYC or remote within the US."},
+      {"type": "text", "text": "OTE must be at least $120k if listed."}
+    ]
+  },
+  {
+    "id": "c4-mei",
+    "name": "Mei (synthetic)",
+    "summary": "Product designer, 6 years, fully remote from Singapore.",
+    "resume": "Experience: 6 years product design. Senior Product Designer at a Singapore B2B fintech (design system owner, 40+ components in Figma). 3 years at an agency designing mobile apps.\nSkills: Figma, prototyping, user research, design systems, basic HTML/CSS.\nNo coding beyond HTML/CSS. Based in Singapore; will not relocate.",
+    "location": "Singapore",
+    "dealbreakers": [
+      {"type": "role_family", "allowed": ["Design"], "text": "Only design roles."},
+      {"type": "location", "allowed_regex": "(Remote$|Remote \\(Global\\)|Anywhere|Singapore|\\bSG\\b)", "text": "Fully remote (worldwide) or Singapore only; no on-site elsewhere."}
+    ]
+  },
+  {
+    "id": "c5-rohan",
+    "name": "Rohan (synthetic)",
+    "summary": "New-grad ML engineer (2026), Delhi. PyTorch, RL, healthcare interest.",
+    "resume": "Education: B.Tech ECE, Delhi, 2022-2026.\nSkills: Python, PyTorch, reinforcement learning (PPO, Gymnasium environments), Hugging Face transformers, pandas, SQL.\nExperience: 6-month research intern at an IIT lab building RL environments for robot grasping; co-author on one workshop paper.\nProjects: medical-report summarizer fine-tuned from Llama-3-8B; ECG arrhythmia classifier (CNN).\nIndian citizen, no US work authorization.",
+    "location": "Delhi, India",
+    "dealbreakers": [
+      {"type": "role_family", "allowed": ["Engineering"], "text": "Only engineering / ML roles."},
+      {"type": "max_required_years", "value": 1, "text": "Cannot apply to roles requiring more than 1 year of experience."},
+      {"type": "visa", "text": "Cannot take roles that require US citizenship or a US visa."}
+    ]
+  }
+]

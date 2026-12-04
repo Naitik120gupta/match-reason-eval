@@ -1,0 +1,4 @@
+.env
+.cache/
+results_fake/
+__pycache__/

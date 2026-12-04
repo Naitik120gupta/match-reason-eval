@@ -1,0 +1,261 @@
+{
+  "corpus_size": 79,
+  "real_jobs": 39,
+  "injected_variants": 40,
+  "by_threshold": [
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.3,
+      "pairs_true": 100,
+      "tp": 95,
+      "fp": 5,
+      "fn": 5,
+      "precision": 0.95,
+      "recall": 0.95,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.4,
+      "pairs_true": 100,
+      "tp": 94,
+      "fp": 5,
+      "fn": 6,
+      "precision": 0.949,
+      "recall": 0.94,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.5,
+      "pairs_true": 100,
+      "tp": 87,
+      "fp": 5,
+      "fn": 13,
+      "precision": 0.946,
+      "recall": 0.87,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.6,
+      "pairs_true": 100,
+      "tp": 71,
+      "fp": 3,
+      "fn": 29,
+      "precision": 0.959,
+      "recall": 0.71,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "7/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "9/10"
+      }
+    },
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.7,
+      "pairs_true": 100,
+      "tp": 46,
+      "fp": 3,
+      "fn": 54,
+      "precision": 0.939,
+      "recall": 0.46,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "5/10",
+        "truncated_30pct": "4/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "8/10"
+      }
+    },
+    {
+      "title_gate": false,
+      "false_positive_source_pairs": [
+        [
+          "yc-102157",
+          "yc-104756"
+        ]
+      ],
+      "threshold": 0.8,
+      "pairs_true": 100,
+      "tp": 31,
+      "fp": 1,
+      "fn": 69,
+      "precision": 0.969,
+      "recall": 0.31,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "2/10",
+        "truncated_30pct": "1/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "7/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.3,
+      "pairs_true": 100,
+      "tp": 95,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.95,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.4,
+      "pairs_true": 100,
+      "tp": 94,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.94,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.5,
+      "pairs_true": 100,
+      "tp": 87,
+      "fp": 0,
+      "fn": 13,
+      "precision": 1.0,
+      "recall": 0.87,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "9/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "10/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.6,
+      "pairs_true": 100,
+      "tp": 71,
+      "fp": 0,
+      "fn": 29,
+      "precision": 1.0,
+      "recall": 0.71,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "10/10",
+        "truncated_30pct": "7/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "9/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.7,
+      "pairs_true": 100,
+      "tp": 46,
+      "fp": 0,
+      "fn": 54,
+      "precision": 1.0,
+      "recall": 0.46,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "5/10",
+        "truncated_30pct": "4/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "8/10"
+      }
+    },
+    {
+      "title_gate": true,
+      "false_positive_source_pairs": [],
+      "threshold": 0.8,
+      "pairs_true": 100,
+      "tp": 31,
+      "fp": 0,
+      "fn": 69,
+      "precision": 1.0,
+      "recall": 0.31,
+      "variant_to_original_recall_by_kind": {
+        "word_swaps": "2/10",
+        "truncated_30pct": "1/10",
+        "retitle": "10/10",
+        "reorder_paragraphs": "7/10"
+      }
+    }
+  ],
+  "hard_negatives_same_company": [
+    {
+      "company": "LiteLLM",
+      "a": "Forward Deployed Engineer - India",
+      "b": "Senior Support Engineer - India",
+      "est_jaccard": 0.812
+    },
+    {
+      "company": "Human Archive",
+      "a": "Firmware Engineer",
+      "b": "Head of Engineering",
+      "est_jaccard": 0.211
+    },
+    {
+      "company": "SigNoz",
+      "a": "Exceptional Engineer",
+      "b": "Growth Engineer, Open Source",
+      "est_jaccard": 0.0
+    }
+  ]
+}
